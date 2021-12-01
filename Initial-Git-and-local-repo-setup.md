@@ -28,7 +28,9 @@ To generate the "Personal Access Token" for the local setup, you need to:
 -Navigate to folder on your desktop where you want the cloned directory
 -Right click and select "Git Bash Here"
 -Enter in the command line:
+```
 > git clone {COPY URL} (This requires Shift+Ins for Git Bash)
+```
 -Window pops up, either enter username and  password or token
 -Select "Token" and copy-paste token generated in Step 3
 
